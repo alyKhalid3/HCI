@@ -1,0 +1,75 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "code": "HCI 301",
+      "title": "Human-Computer Interaction",
+      "instructor": "Dr. Sara Nabil",
+      "credits": 3,
+      "color": "#2f5d50",
+      "schedule": "Sun, Tue · 10:00",
+      "room": "Hall B2",
+      "description": "Principles of user-centred design, prototyping and usability evaluation. The course project is a full redesign of a real campus service."
+    },
+    {
+      "id": 2,
+      "code": "CS 220",
+      "title": "Data Structures",
+      "instructor": "Dr. Omar Fathy",
+      "credits": 4,
+      "color": "#3b5b92",
+      "schedule": "Mon, Wed · 12:00",
+      "room": "Lab 3",
+      "description": "Lists, trees, graphs, hashing and the analysis of algorithms."
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "title": "Usability test report",
+      "type": "project",
+      "description": "Run 5 think-aloud sessions and write up the findings with severity ratings.",
+      "dueDate": "2026-12-18",
+      "priority": "high",
+      "status": "in-progress"
+    },
+    {
+      "id": 2,
+      "courseId": 1,
+      "title": "Low-fidelity wireframes",
+      "type": "assignment",
+      "description": "Paper wireframes for the three main flows.",
+      "dueDate": "2026-12-10",
+      "priority": "medium",
+      "status": "done"
+    },
+    {
+      "id": 3,
+      "courseId": 2,
+      "title": "Binary search tree assignment",
+      "type": "assignment",
+      "description": "Implement insert, delete and in-order traversal with tests.",
+      "dueDate": "2026-12-20",
+      "priority": "high",
+      "status": "todo"
+    },
+    {
+      "id": 4,
+      "courseId": 2,
+      "title": "Read chapter 7: Graphs",
+      "type": "reading",
+      "description": "",
+      "dueDate": "2026-12-12",
+      "priority": "low",
+      "status": "todo"
+    }
+  ],
+  "profile": {
+    "name": "Alex Morgan",
+    "email": "alex.morgan@example.edu",
+    "university": "Cairo University",
+    "major": "Computer Science",
+    "defaultTaskSort": "dueDate"
+  }
+}
