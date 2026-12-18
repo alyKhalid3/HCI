@@ -1,0 +1,57 @@
+/* Courses: course cards, progress bars, colour swatches, result count and the modal. */
+
+.progress { height: 6px; background: #efeee9; border-radius: 999px; overflow: hidden; }
+.progress-fill { height: 100%; border-radius: 999px; transition: width .3s ease; }
+
+/* Course cards */
+.course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.course-card {
+  position: relative;
+  padding: 20px 20px 18px;
+  display: flex; flex-direction: column; gap: 4px;
+  overflow: hidden;
+  transition: border-color .15s, transform .15s;
+}
+.course-card::before {
+  content: ''; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--course);
+}
+.course-card:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+.course-code { font-size: 12.5px; font-weight: 500; color: var(--course); }
+.course-card h3 { font-size: 16px; margin-bottom: 2px; }
+.course-card .info { display: flex; flex-direction: column; gap: 2px; color: var(--muted); font-size: 13px; }
+.course-card .progress-wrap { margin-top: 16px; }
+.course-card .progress-meta { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+
+.result-count { font-size: 12.5px; color: var(--muted); margin: -6px 0 10px; }
+
+.swatches { display: flex; gap: 8px; flex-wrap: wrap; }
+.swatch {
+  width: 26px; height: 26px; border-radius: 50%;
+  border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--border);
+  cursor: pointer; padding: 0;
+}
+.swatch.selected { box-shadow: 0 0 0 2px var(--text); }
+
+/* ---------- Modal ---------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(25, 25, 23, .32);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  z-index: 10;
+  animation: fade .15s ease;
+}
+.modal {
+  width: 100%; max-width: 540px; max-height: calc(100vh - 32px); overflow-y: auto;
+  background: var(--surface); border-radius: 16px; padding: 22px 24px;
+  box-shadow: 0 20px 50px rgba(25, 25, 23, .18);
+  animation: rise .18s ease;
+}
+.modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+.modal-head h2 { font-size: 17px; }
+.icon-btn { border: none; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: var(--muted); border-radius: 6px; padding: 2px 6px; }
+.icon-btn:hover { background: var(--bg); color: var(--text); }
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
