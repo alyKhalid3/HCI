@@ -21,6 +21,61 @@
       "schedule": "Mon, Wed · 12:00",
       "room": "Lab 3",
       "description": "Lists, trees, graphs, hashing and the analysis of algorithms."
+    },
+    {
+      "id": 3,
+      "code": "MATH 210",
+      "title": "Linear Algebra",
+      "instructor": "Dr. Laila Hassan",
+      "credits": 3,
+      "color": "#a0612e",
+      "schedule": "Sun, Wed · 08:30",
+      "room": "Room 114",
+      "description": "Vector spaces, matrices, eigenvalues and their applications."
+    },
+    {
+      "id": 4,
+      "code": "CS 340",
+      "title": "Database Systems",
+      "instructor": "Dr. Karim Adel",
+      "credits": 3,
+      "color": "#6b4f8a",
+      "schedule": "Tue, Thu · 14:00",
+      "room": "Lab 1",
+      "description": "Relational modelling, SQL, normalisation, indexing and transactions."
+    },
+    {
+      "id": 5,
+      "code": "CS 360",
+      "title": "Operating Systems",
+      "instructor": "Dr. Hany Saleh",
+      "credits": 4,
+      "color": "#94404f",
+      "schedule": "Mon, Thu · 10:00",
+      "room": "Hall A1",
+      "description": "Processes, threads, scheduling, memory management and file systems."
+    },
+    {
+      "id": 6,
+      "code": "STAT 201",
+      "title": "Probability & Statistics",
+      "instructor": "Dr. Mona Raafat",
+      "credits": 3,
+      "color": "#3d7a86",
+      "schedule": "Tue · 12:00",
+      "room": "Room 208",
+      "description": "Random variables, distributions, estimation and hypothesis testing."
+    },
+    {
+      "id": 7,
+      "code": "ENG 105",
+      "title": "Technical Writing",
+      "instructor": "Ms. Nour Ibrahim",
+      "credits": 2,
+      "color": "#7a7340",
+      "schedule": "Thu · 16:00",
+      "room": "Room 021",
+      "description": "Writing clear reports, documentation and proposals for technical readers."
     }
   ],
   "tasks": [
@@ -62,6 +117,216 @@
       "description": "",
       "dueDate": "2026-12-12",
       "priority": "low",
+      "status": "todo"
+    },
+    {
+      "id": 5,
+      "courseId": 3,
+      "title": "Problem set 5",
+      "type": "assignment",
+      "description": "Questions 1–12 on eigenvalues and diagonalisation.",
+      "dueDate": "2026-12-22",
+      "priority": "medium",
+      "status": "todo"
+    },
+    {
+      "id": 6,
+      "courseId": 1,
+      "title": "Heuristic evaluation",
+      "type": "assignment",
+      "description": "Evaluate the library website against Nielsen's 10 heuristics.",
+      "dueDate": "2026-12-03",
+      "priority": "medium",
+      "status": "done"
+    },
+    {
+      "id": 7,
+      "courseId": 1,
+      "title": "Final presentation",
+      "type": "project",
+      "description": "10-minute presentation of the redesign with a clickable prototype.",
+      "dueDate": "2027-01-07",
+      "priority": "high",
+      "status": "todo"
+    },
+    {
+      "id": 8,
+      "courseId": 2,
+      "title": "Midterm exam",
+      "type": "exam",
+      "description": "Covers chapters 1–5. Closed book.",
+      "dueDate": "2026-11-26",
+      "priority": "high",
+      "status": "done"
+    },
+    {
+      "id": 9,
+      "courseId": 2,
+      "title": "Hash table quiz",
+      "type": "quiz",
+      "description": "Short quiz on open addressing and chaining.",
+      "dueDate": "2026-12-16",
+      "priority": "medium",
+      "status": "todo"
+    },
+    {
+      "id": 10,
+      "courseId": 2,
+      "title": "Final exam",
+      "type": "exam",
+      "description": "Comprehensive. One A4 cheat sheet allowed.",
+      "dueDate": "2027-01-14",
+      "priority": "high",
+      "status": "todo"
+    },
+    {
+      "id": 11,
+      "courseId": 3,
+      "title": "Problem set 4",
+      "type": "assignment",
+      "description": "Determinants and inverse matrices.",
+      "dueDate": "2026-12-08",
+      "priority": "medium",
+      "status": "done"
+    },
+    {
+      "id": 12,
+      "courseId": 3,
+      "title": "Quiz 3: Vector spaces",
+      "type": "quiz",
+      "description": "",
+      "dueDate": "2026-12-14",
+      "priority": "medium",
+      "status": "todo"
+    },
+    {
+      "id": 13,
+      "courseId": 3,
+      "title": "Final exam",
+      "type": "exam",
+      "description": "Chapters 1–7.",
+      "dueDate": "2027-01-11",
+      "priority": "high",
+      "status": "todo"
+    },
+    {
+      "id": 14,
+      "courseId": 4,
+      "title": "ER diagram for the library system",
+      "type": "assignment",
+      "description": "Entities, relationships and cardinalities. Submit as PDF.",
+      "dueDate": "2026-12-05",
+      "priority": "medium",
+      "status": "done"
+    },
+    {
+      "id": 15,
+      "courseId": 4,
+      "title": "SQL lab 6: Joins",
+      "type": "assignment",
+      "description": "Write the 15 queries in the lab sheet against the sample database.",
+      "dueDate": "2026-12-17",
+      "priority": "medium",
+      "status": "in-progress"
+    },
+    {
+      "id": 16,
+      "courseId": 4,
+      "title": "Normalisation reading",
+      "type": "reading",
+      "description": "Chapter 14, sections 1–4.",
+      "dueDate": "2026-12-19",
+      "priority": "low",
+      "status": "todo"
+    },
+    {
+      "id": 17,
+      "courseId": 4,
+      "title": "Term project: booking app database",
+      "type": "project",
+      "description": "Schema, seed data and 10 reporting queries. Team of three.",
+      "dueDate": "2027-01-05",
+      "priority": "high",
+      "status": "in-progress"
+    },
+    {
+      "id": 18,
+      "courseId": 5,
+      "title": "Process scheduler simulation",
+      "type": "project",
+      "description": "Simulate FCFS, SJF and Round Robin and compare average waiting times.",
+      "dueDate": "2026-12-23",
+      "priority": "high",
+      "status": "in-progress"
+    },
+    {
+      "id": 19,
+      "courseId": 5,
+      "title": "Read: Virtual memory",
+      "type": "reading",
+      "description": "Chapter 9 of the textbook.",
+      "dueDate": "2026-12-13",
+      "priority": "low",
+      "status": "done"
+    },
+    {
+      "id": 20,
+      "courseId": 5,
+      "title": "Deadlock quiz",
+      "type": "quiz",
+      "description": "",
+      "dueDate": "2026-12-21",
+      "priority": "medium",
+      "status": "todo"
+    },
+    {
+      "id": 21,
+      "courseId": 6,
+      "title": "Homework 6: Distributions",
+      "type": "assignment",
+      "description": "Binomial, Poisson and normal approximation problems.",
+      "dueDate": "2026-12-11",
+      "priority": "medium",
+      "status": "in-progress"
+    },
+    {
+      "id": 22,
+      "courseId": 6,
+      "title": "Hypothesis testing worksheet",
+      "type": "assignment",
+      "description": "",
+      "dueDate": "2026-12-28",
+      "priority": "low",
+      "status": "todo"
+    },
+    {
+      "id": 23,
+      "courseId": 6,
+      "title": "Final exam",
+      "type": "exam",
+      "description": "Formula sheet is provided.",
+      "dueDate": "2027-01-18",
+      "priority": "high",
+      "status": "todo"
+    },
+    {
+      "id": 24,
+      "courseId": 7,
+      "title": "Lab report draft",
+      "type": "assignment",
+      "description": "First draft of the lab report for peer review.",
+      "dueDate": "2026-12-09",
+      "priority": "low",
+      "status": "done"
+    },
+    {
+      "id": 25,
+      "courseId": 7,
+      "title": "User manual for a CLI tool",
+      "type": "project",
+      "description": "Write a 4-page user manual with a getting-started section.",
+      "dueDate": "2026-12-24",
+      "priority": "medium",
       "status": "todo"
     }
   ],
