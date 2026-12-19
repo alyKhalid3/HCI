@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Courses from './pages/Courses';
+import Tasks from './pages/Tasks';
 import { EmptyState } from './components/States';
 
 // Shown on "/" until the Dashboard page is added.
@@ -14,6 +15,7 @@ export default function App() {
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
         <Route path="/courses" element={<Courses />} />
+        <Route path="/tasks" element={<Tasks />} />
         <Route path="*" element={<EmptyState title="Page not found" />} />
       </Route>
     </Routes>
